@@ -1,0 +1,14 @@
+{
+  "name": "quadro-comandi",
+  "owner": {
+    "name": "Alessio e Claude Code"
+  },
+  "description": "Mod per Claude Code in italiano: il quadro comandi che accende e spegne le mod italiane",
+  "plugins": [
+    {
+      "name": "quadro-comandi",
+      "source": "./",
+      "description": "Un pannello laterale con gli interruttori per accendere e spegnere le mod italiane; apre con /quadro."
+    }
+  ]
+}

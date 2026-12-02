@@ -1,0 +1,10 @@
+{
+  "name": "quadro-comandi",
+  "version": "0.1.0",
+  "description": "Un pannello laterale con gli interruttori per accendere e spegnere le mod italiane; apre con /quadro.",
+  "author": {
+    "name": "Alessio e Claude Code"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

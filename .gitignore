@@ -1,0 +1,8 @@
+.claude/settings.local.json
+.claude-plugin/types/
+node_modules/
+*.log
+# Solo sul PC di chi sviluppa
+STATO.md
+CLAUDE.md
+installa-locale.ps1
